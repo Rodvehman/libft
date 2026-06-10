@@ -6,11 +6,13 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/26 11:12:52 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/26 11:14:42 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:55:46 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isdigit(char c)
+#include "libft.h"
+
+int	ft_isdigit(int c)
 {
 	if (c >= 48 && c <= 57)
 		return (1);

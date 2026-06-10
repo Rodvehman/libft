@@ -6,11 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/26 16:10:38 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/26 17:18:48 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:08:02 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 void	ft_bzero(void *s, size_t n)
 {

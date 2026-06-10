@@ -6,9 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 16:06:52 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/27 16:10:04 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:11:03 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_tolower(int c)
 {

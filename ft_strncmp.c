@@ -6,11 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/29 15:01:01 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/29 16:06:12 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:10:50 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
@@ -19,7 +19,7 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	if (n == 0)
 		return (0);
 	i = 0;
-	while (i < n && s1[i] && s1[i] == s2[i])
+	while (i < (n - 1) && s1[i] && s1[i] == s2[i])
 		i++;
 	return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 }

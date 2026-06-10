@@ -6,11 +6,13 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/26 11:16:46 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/26 11:25:39 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:54:33 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isalnum(char c)
+#include "libft.h"
+
+int	ft_isalnum(int c)
 {
 	if ((c >= 48 && c <= 57) || (c >= 65 && c <= 90)
 		|| (c >= 97 && c <= 122))

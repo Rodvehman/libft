@@ -6,11 +6,13 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/26 11:26:41 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/26 11:29:15 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:55:26 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isascii(char c)
+#include "libft.h"
+
+int	ft_isascii(int c)
 {
 	if (c >= 0 && c <= 127)
 		return (1);

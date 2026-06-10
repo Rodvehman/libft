@@ -6,11 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/29 16:15:24 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/29 16:43:14 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:09:39 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {

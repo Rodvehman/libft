@@ -6,9 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/26 11:34:24 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/26 11:36:37 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:10:45 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_strlen(char *str)
 {

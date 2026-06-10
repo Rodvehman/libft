@@ -6,11 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/26 11:50:23 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/26 17:15:54 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:10:01 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 void	*ft_memset(void *s, int c, size_t n)
 {

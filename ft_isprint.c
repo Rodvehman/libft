@@ -5,12 +5,14 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/05/26 11:31:28 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/26 11:32:36 by rovehman         ###   ########.fr       */
+/*   Created: 2026/06/02 14:33:48 by rovehman          #+#    #+#             */
+/*   Updated: 2026/06/02 14:56:49 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isprint(char c)
+#include "libft.h"
+
+int	ft_isprint(int c)
 {
 	if (c >= 32 && c <= 126)
 		return (1);

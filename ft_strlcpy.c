@@ -6,11 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 11:01:04 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/27 12:20:18 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:10:39 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 size_t	ft_strlcpy(char *dst, char *src, size_t n)
 {

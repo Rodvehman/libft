@@ -6,9 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 15:35:11 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/27 16:07:00 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:11:09 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_toupper(int c)
 {

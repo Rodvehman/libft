@@ -6,11 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/29 11:38:42 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/29 16:17:41 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:10:05 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 char	*ft_strchr(const char *s, int c)
 {

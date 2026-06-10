@@ -6,33 +6,35 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 13:45:06 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/27 15:33:46 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 17:57:03 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
-size_t	ft_strlcat(char *dst, const char *src, size_t dstsize)
+size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
 	size_t	size_dst;
 	size_t	size_src;
-	size_t	i;
+	size_t	start_dst;
+	size_t	j;
 
+	size_dst = 0;
 	size_src = 0;
+	j = 0;
+	while (dst[size_dst] && size_dst < size)
+		size_dst++;
 	while (src[size_src])
 		size_src++;
-	size_dst = 0;
-	while (dst[size_dst] && size_dst < dstsize)
-		size_dst++;
-	if (size_dst == dstsize)
-		return (dstsize + size_src);
-	i = 0;
-	while (src[i] && (size_dst < (dstsize - 1)))
+	if (size_dst == size)
+		return (size + size_src);
+	start_dst = size_dst;
+	while (src[j] && size_dst < (size - 1))
 	{
-		dst[size_dst] = src[i];
-		i++;
+		dst[size_dst] = src[j];
+		j++;
 		size_dst++;
 	}
 	dst[size_dst] = '\0';
-	return ((dstsize - i) + size_src);
+	return (start_dst + size_src);
 }

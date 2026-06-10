@@ -6,11 +6,11 @@
 /*   By: rovehman <rovehman@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 12:56:29 by rovehman          #+#    #+#             */
-/*   Updated: 2026/05/27 13:41:27 by rovehman         ###   ########.fr       */
+/*   Updated: 2026/06/02 14:09:57 by rovehman         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 void	*ft_memmove(void *dst, void *src, size_t len)
 {
